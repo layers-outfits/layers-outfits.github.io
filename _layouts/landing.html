@@ -19,6 +19,7 @@
   {%- for style in styles %}
   <link rel="stylesheet" href="/assets/css/{{ style }}.css?v={{ version }}">
   {%- endfor %}
+  <script src="/assets/js/anchors.js?v={{ version }}" defer></script>
 </head>
 <body>
   {% include header.html %}
