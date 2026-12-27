@@ -17,7 +17,7 @@ Landing page of the Layers app, served by GitHub Pages with Jekyll from `main`.
 ## Rules
 
 - No text in templates: add it to both data files. The brand names `Layers` and `Premium` in the Premium section are the exception.
-- JavaScript only in `assets/js/anchors.js`, which keeps section links out of the address. No inline styles, no third-party requests.
+- JavaScript only in `assets/js/anchors.js`, which keeps section links out of the address and opens reloads at the top. No inline styles, no third-party requests.
 - Colors, fonts and shared spacing come from `tokens.css`.
 - Class names follow `block__element--modifier`.
 - The only comments allowed are `MARK: - Name` section markers.
