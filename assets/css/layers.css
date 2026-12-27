@@ -1,0 +1,118 @@
+/* MARK: - Layers */
+
+.layers {
+  --layer-unit: 1.35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(32px, 7vw, 96px);
+  padding: var(--space-section) var(--space-page);
+}
+
+.layers__copy {
+  flex: 0 1 460px;
+}
+
+.layers__copy .section-heading {
+  align-items: flex-start;
+  text-align: left;
+}
+
+/* MARK: - Layer Stack */
+
+.layers__stack {
+  display: flex;
+  flex: none;
+  flex-direction: column-reverse;
+  width: calc(400 * var(--layer-unit));
+  padding: calc(36 * var(--layer-unit)) 0;
+}
+
+.layers__layer {
+  position: relative;
+  height: calc(74 * var(--layer-unit));
+}
+
+.layers__plane,
+.layers__garment {
+  position: absolute;
+  top: 50%;
+  left: calc(140 * var(--layer-unit));
+  transform: translate(-50%, -50%) scaleY(0.53) rotate(-36deg);
+}
+
+.layers__plane {
+  width: calc(196 * var(--layer-unit));
+  height: calc(196 * var(--layer-unit));
+  border: 1px solid rgba(10, 10, 10, 0.09);
+  border-radius: calc(34 * var(--layer-unit));
+  background: linear-gradient(225deg, rgba(255, 255, 255, 0.94), rgba(244, 244, 245, 0.72));
+  box-shadow: calc(-14 * var(--layer-unit)) calc(16 * var(--layer-unit)) calc(22 * var(--layer-unit)) rgba(60, 45, 30, 0.1);
+}
+
+.layers__garment {
+  width: calc(164 * var(--layer-unit));
+  height: calc(164 * var(--layer-unit));
+  object-fit: contain;
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.22));
+}
+
+.layers__garment--glasses {
+  width: calc(110 * var(--layer-unit));
+  height: calc(110 * var(--layer-unit));
+}
+
+.layers__label {
+  position: absolute;
+  top: 50%;
+  left: calc(264 * var(--layer-unit));
+  display: flex;
+  align-items: center;
+  gap: var(--space-small);
+  transform: translateY(-50%);
+  color: var(--color-muted);
+  font-size: calc(12px + var(--layer-unit) * 3);
+  white-space: nowrap;
+}
+
+.layers__label::before {
+  width: calc(14 * var(--layer-unit));
+  height: 1.5px;
+  background: currentColor;
+  content: "";
+  opacity: 0.5;
+}
+
+@media (max-width: 1100px) {
+  .layers {
+    flex-direction: column;
+  }
+
+  .layers__copy {
+    flex: none;
+  }
+
+  .layers__copy .section-heading {
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .layers {
+    --layer-unit: min(0.85px, 0.21vw);
+  }
+}
+
+@media (max-width: 360px) {
+  .layers {
+    --layer-unit: 0.62px;
+
+    padding-inline: 8px;
+  }
+
+  .layers__label {
+    font-size: 12px;
+  }
+}

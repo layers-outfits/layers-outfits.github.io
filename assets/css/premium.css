@@ -1,0 +1,113 @@
+/* MARK: - Premium */
+
+.premium {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-large);
+  padding: var(--space-section) 16px;
+  background: var(--color-night);
+  color: var(--color-night-text);
+  text-align: center;
+}
+
+.premium__eyebrow {
+  margin-bottom: -16px;
+  color: var(--color-champagne);
+}
+
+.premium__title {
+  padding: 0 0.15em 0.1em;
+  background: var(--gradient-enhance);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  font-family: var(--font-display);
+  font-size: clamp(56px, 7.5vw, 96px);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.premium__lead {
+  max-width: 28em;
+  color: var(--color-night-muted);
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+/* MARK: - Premium Table */
+
+.premium__card {
+  width: 100%;
+  max-width: 760px;
+  padding: 16px clamp(12px, 4vw, 48px) 24px;
+  border: 1px solid var(--color-night-hairline);
+  border-radius: 32px;
+}
+
+.premium__table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.premium__plan {
+  height: 56px;
+  color: var(--color-night-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.premium__plan--paid {
+  border-radius: 16px 16px 0 0;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--color-champagne);
+}
+
+.premium__feature,
+.premium__free,
+.premium__paid {
+  height: 92px;
+  border-top: 1px solid var(--color-night-hairline);
+}
+
+.premium__feature {
+  font-size: clamp(14px, 1.6vw, 19px);
+  font-weight: 400;
+  text-align: left;
+}
+
+.premium__free {
+  color: var(--color-night-muted);
+  font-family: var(--font-display);
+  font-size: clamp(20px, 2vw, 24px);
+}
+
+.premium__paid {
+  background: rgba(255, 255, 255, 0.05);
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.2vw, 40px);
+  white-space: nowrap;
+}
+
+.premium__period {
+  color: var(--color-night-muted);
+  font-family: var(--font-body);
+  font-size: 13px;
+}
+
+.premium__note {
+  max-width: 36em;
+  color: var(--color-night-muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .premium__period {
+    display: block;
+  }
+}

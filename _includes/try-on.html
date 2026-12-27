@@ -1,0 +1,18 @@
+<section class="try-on" id="features">
+  {% include section-heading.html eyebrow=text.try_on.eyebrow title=text.try_on.title text=text.try_on.text %}
+  <div class="try-on__comparison">
+    <figure class="try-on__side">
+      <div class="try-on__picture">
+        {% include outfit.html %}
+      </div>
+      <figcaption class="try-on__caption">{{ text.try_on.before }}</figcaption>
+    </figure>
+    {% include arrow.html %}
+    <figure class="try-on__side">
+      <div class="try-on__picture try-on__picture--mannequin">
+        <img class="try-on__mannequin" src="/assets/images/mannequin.webp" alt="{{ text.try_on.alt }}" loading="lazy">
+      </div>
+      <figcaption class="try-on__caption">{{ text.try_on.after }}</figcaption>
+    </figure>
+  </div>
+</section>

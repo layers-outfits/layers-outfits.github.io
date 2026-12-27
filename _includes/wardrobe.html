@@ -1,0 +1,13 @@
+<section class="wardrobe">
+  {% include section-heading.html eyebrow=text.wardrobe.eyebrow title=text.wardrobe.title text=text.wardrobe.text %}
+  <div class="wardrobe__screens">
+    <figure class="wardrobe__screen">
+      <img class="wardrobe__image" src="/assets/images/{{ page.lang }}/wardrobe.webp" alt="{{ text.wardrobe.items.alt }}" width="760" height="1131" loading="lazy">
+      <figcaption class="wardrobe__caption">{{ text.wardrobe.items.caption }}</figcaption>
+    </figure>
+    <figure class="wardrobe__screen">
+      <img class="wardrobe__image" src="/assets/images/{{ page.lang }}/outfits.webp" alt="{{ text.wardrobe.outfits.alt }}" width="760" height="1131" loading="lazy">
+      <figcaption class="wardrobe__caption">{{ text.wardrobe.outfits.caption }}</figcaption>
+    </figure>
+  </div>
+</section>

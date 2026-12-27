@@ -1,0 +1,36 @@
+{%- assign text = site.data[page.lang] -%}
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ text.meta.title }}</title>
+  <meta name="description" content="{{ text.meta.description }}">
+  <meta property="og:title" content="{{ text.meta.title }}">
+  <meta property="og:description" content="{{ text.meta.description }}">
+  <meta property="og:image" content="{{ '/assets/images/icon-180.png' | absolute_url }}">
+  <link rel="canonical" href="{{ text.meta.path | absolute_url }}">
+  <link rel="alternate" hreflang="ru" href="{{ site.data.ru.meta.path | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ site.data.en.meta.path | absolute_url }}">
+  <link rel="icon" href="/assets/images/icon-64.png">
+  <link rel="apple-touch-icon" href="/assets/images/icon-180.png">
+  {%- assign styles = "tokens,base,components,outfit,header,hero,try-on,layers,wardrobe,privacy,premium,faq,closing,footer" | split: "," %}
+  {%- for style in styles %}
+  <link rel="stylesheet" href="/assets/css/{{ style }}.css">
+  {%- endfor %}
+</head>
+<body>
+  {% include header.html %}
+  <main>
+    {% include hero.html %}
+    {% include try-on.html %}
+    {% include layers.html %}
+    {% include wardrobe.html %}
+    {% include privacy.html %}
+    {% include premium.html %}
+    {% include faq.html %}
+    {% include closing.html %}
+  </main>
+  {% include footer.html %}
+</body>
+</html>
