@@ -3,6 +3,7 @@ meta:
   description: "Сфотографируйте одежду и собирайте образы в телефоне."
   path: /
 header:
+  menu: Меню
   features: Возможности
   premium: Premium
   support: Поддержка

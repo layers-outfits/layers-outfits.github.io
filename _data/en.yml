@@ -3,6 +3,7 @@ meta:
   description: "Photograph your clothes and build outfits on your phone."
   path: /en/
 header:
+  menu: Menu
   features: Features
   premium: Premium
   support: Support
