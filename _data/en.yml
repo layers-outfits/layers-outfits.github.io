@@ -11,10 +11,12 @@ store:
   soon: Coming soon to the App Store
   download: Download on the App Store
 hero:
-  eyebrow: For iPhone and iPad
   title_start: Your whole closet
   title_end: "on your&nbsp;phone"
-  text: "Photograph your clothes and put outfits together without pulling everything out of the&nbsp;closet."
+  text: "Photograph your clothes once, then put outfits together without opening your&nbsp;wardrobe."
+  devices:
+    phone: iPhone
+    tablet: iPad
   snap:
     title: 1. Snap an item
     text: On the floor or on a chair. The background is removed for you

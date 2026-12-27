@@ -11,10 +11,12 @@ store:
   soon: Скоро в App Store
   download: Скачать в App Store
 hero:
-  eyebrow: Для iPhone и iPad
   title_start: Весь ваш шкаф
   title_end: "в&nbsp;телефоне"
-  text: "Сфотографируйте одежду и&nbsp;собирайте образы, не&nbsp;вытаскивая всё из&nbsp;шкафа."
+  text: "Сфотографируйте вещи один раз и&nbsp;собирайте образы, не&nbsp;открывая&nbsp;шкаф."
+  devices:
+    phone: iPhone
+    tablet: iPad
   snap:
     title: 1. Снимите вещь
     text: Хоть на полу, хоть на стуле. Фон уберётся сам
