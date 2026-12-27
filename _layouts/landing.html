@@ -15,8 +15,9 @@
   <link rel="icon" href="/assets/images/icon-64.png">
   <link rel="apple-touch-icon" href="/assets/images/icon-180.png">
   {%- assign styles = "tokens,base,components,outfit,header,hero,try-on,layers,wardrobe,privacy,premium,faq,closing,footer" | split: "," %}
+  {%- assign version = site.time | date: "%s" %}
   {%- for style in styles %}
-  <link rel="stylesheet" href="/assets/css/{{ style }}.css">
+  <link rel="stylesheet" href="/assets/css/{{ style }}.css?v={{ version }}">
   {%- endfor %}
 </head>
 <body>
