@@ -1,0 +1,8 @@
+title: "Layers: AI Outfit Maker"
+url: https://layers-outfits.github.io
+app_store_url: ""
+contact_email: layers.outfits@gmail.com
+copyright: "© 2026 Ilya Maiseyenka"
+exclude:
+  - README.md
+  - CLAUDE.md

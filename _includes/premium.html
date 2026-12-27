@@ -1,0 +1,34 @@
+<section class="premium" id="premium">
+  <p class="eyebrow premium__eyebrow">Layers</p>
+  <h2 class="premium__title">Premium</h2>
+  <p class="premium__lead">{{ text.premium.text }}</p>
+  <div class="premium__card">
+    <table class="premium__table">
+      <thead>
+        <tr>
+          <td></td>
+          <th class="premium__plan" scope="col">{{ text.premium.free }}</th>
+          <th class="premium__plan premium__plan--paid" scope="col">{{ text.premium.paid }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th class="premium__feature" scope="row">{{ text.premium.items }}</th>
+          <td class="premium__free">12</td>
+          <td class="premium__paid">∞</td>
+        </tr>
+        <tr>
+          <th class="premium__feature" scope="row">{{ text.premium.outfits }}</th>
+          <td class="premium__free">3</td>
+          <td class="premium__paid">∞</td>
+        </tr>
+        <tr>
+          <th class="premium__feature" scope="row">{{ text.premium.requests }}</th>
+          <td class="premium__free">3 <span class="premium__period">{{ text.premium.once }}</span></td>
+          <td class="premium__paid">50–150 <span class="premium__period">{{ text.premium.monthly }}</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="premium__note">{{ text.premium.note }}<br>{{ text.premium.subscription }}</p>
+</section>

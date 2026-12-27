@@ -1,0 +1,15 @@
+/* MARK: - Closing */
+
+.closing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 48px var(--space-page) var(--space-section);
+  text-align: center;
+}
+
+.closing__icon {
+  border-radius: 22px;
+  box-shadow: 0 12px 32px rgba(60, 45, 30, 0.18);
+}

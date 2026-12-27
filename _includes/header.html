@@ -1,0 +1,16 @@
+<header class="header">
+  <a class="header__brand" href="{{ text.meta.path }}">
+    <img class="header__icon" src="/assets/images/icon-180.png" alt="" width="40" height="40">
+    Layers
+  </a>
+  <nav class="header__nav">
+    <a class="header__link" href="#features">{{ text.header.features }}</a>
+    <a class="header__link" href="#premium">{{ text.header.premium }}</a>
+    <a class="header__link" href="/support/">{{ text.header.support }}</a>
+    <span class="header__languages">
+      <a class="header__language" href="{{ site.data.ru.meta.path }}"{% if page.lang == "ru" %} aria-current="page"{% endif %}>RU</a>
+      ·
+      <a class="header__language" href="{{ site.data.en.meta.path }}"{% if page.lang == "en" %} aria-current="page"{% endif %}>EN</a>
+    </span>
+  </nav>
+</header>

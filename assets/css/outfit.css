@@ -1,0 +1,49 @@
+/* MARK: - Outfit */
+
+.outfit {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 920 / 1310;
+}
+
+.outfit__item {
+  position: absolute;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.14));
+}
+
+.outfit__item--jeans {
+  top: 45.11%;
+  left: 33.26%;
+  width: 41.85%;
+}
+
+.outfit__item--tee {
+  top: 4.5%;
+  left: 0.98%;
+  width: 57.17%;
+}
+
+.outfit__item--jacket {
+  top: 0.84%;
+  left: 35.87%;
+  width: 59.24%;
+}
+
+.outfit__item--bag {
+  top: 50.31%;
+  left: 4.67%;
+  width: 30.11%;
+}
+
+.outfit__item--glasses {
+  top: 50.38%;
+  left: 63.59%;
+  width: 29.24%;
+}
+
+.outfit__item--boots {
+  top: 76.11%;
+  left: 58.26%;
+  width: 39.89%;
+}

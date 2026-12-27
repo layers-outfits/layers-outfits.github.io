@@ -1,0 +1,98 @@
+meta:
+  title: "Layers: AI Outfit Maker"
+  description: "Photograph your clothes and build outfits on your phone."
+  path: /en/
+header:
+  features: Features
+  premium: Premium
+  support: Support
+store:
+  soon: Coming soon to the App Store
+  download: Download on the App Store
+hero:
+  eyebrow: For iPhone and iPad
+  title_start: Your whole closet
+  title_end: "on your&nbsp;phone"
+  text: "Photograph your clothes and put outfits together without pulling everything out of the&nbsp;closet."
+  snap:
+    title: 1. Snap an item
+    text: On the floor or on a chair. The background is removed for you
+    alt: A crumpled jacket cut out from a photo
+  enhance:
+    title: 2. Enhance the photo
+    text: AI smooths out the creases, so the item looks like a catalogue shot
+    alt: The same jacket after AI enhancement
+  combine:
+    title: 3. Build an outfit
+    text: Add jeans, boots and a bag, then save it
+outfit:
+  alt: An outfit with a jacket, T-shirt, jeans, bag, sunglasses and boots
+try_on:
+  eyebrow: AI try-on
+  title: Try it on without changing
+  text: "Pick a female or male mannequin and it wears your&nbsp;outfit."
+  before: Put together
+  after: Tried on
+  alt: The same outfit on a mannequin
+layers:
+  eyebrow: Layers
+  title: What goes over what
+  text: "Spread an outfit into layers and drag an item higher or lower, just like in the&nbsp;app."
+  accessories: Accessories
+  bags: Bags
+  outerwear: Outerwear
+  t_shirts: T-Shirts
+  trousers: Trousers & Jeans
+  shoes: Shoes
+wardrobe:
+  eyebrow: Wardrobe and outfits
+  title: Find things right away
+  text: "The app sorts your items into categories and keeps outfits under the names you give&nbsp;them."
+  items:
+    caption: Search and filters for your items
+    alt: The wardrobe screen in Layers
+  outfits:
+    caption: For work, weekends and walks
+    alt: The outfits screen in Layers
+privacy:
+  eyebrow: Privacy
+  title: "Your wardrobe stays with&nbsp;you"
+  text: We don’t ask for an email or a password.
+  device:
+    title: Stored on your device
+    text: Items, outfits and photos are kept on your iPhone or iPad.
+  permission:
+    title: AI only with permission
+    text: A photo is sent for processing only when you ask to enhance it or try it on. You can turn this off.
+  ads:
+    title: No ads
+    text: No banners and no pop-up videos.
+premium:
+  text: "Start for free. Premium lifts the limits and adds AI requests every&nbsp;month."
+  free: Free
+  paid: Premium
+  items: Items
+  outfits: Outfits
+  requests: AI requests
+  once: in total
+  monthly: a month
+  note: An AI request is one photo enhancement or one mannequin try-on.
+  subscription: Monthly or yearly subscription, cancel any time.
+faq:
+  title: Questions
+  questions:
+    - question: Do I need to sign up?
+      answer: No. Open the app and start adding your clothes.
+    - question: What works without AI?
+      answer: "Everything except photo enhancement and mannequin try-on: the camera, background removal, outfits and search."
+    - question: How do I cancel my subscription?
+      answer: Open Settings on your iPhone, tap your name, then Subscriptions. Deleting the app does not cancel it.
+    - question: How do I delete my data?
+      answer: Layers Settings has Delete All Data and Delete Account.
+    - question: What does the app run on?
+      answer: iPhone and iPad with iOS 27 or later.
+closing:
+  title: Easier mornings
+footer:
+  privacy: Privacy
+  support: Support

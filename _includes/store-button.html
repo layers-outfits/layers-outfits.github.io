@@ -1,0 +1,5 @@
+{%- if site.app_store_url == "" -%}
+<span class="store-button">{{ text.store.soon }}</span>
+{%- else -%}
+<a class="store-button" href="{{ site.app_store_url }}">{{ text.store.download }}</a>
+{%- endif -%}

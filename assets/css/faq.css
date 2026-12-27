@@ -1,0 +1,31 @@
+/* MARK: - FAQ */
+
+.faq {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-large);
+  padding: var(--space-section) var(--space-page);
+}
+
+.faq__list {
+  width: 100%;
+  max-width: 720px;
+}
+
+.faq__item {
+  border-top: 1px solid var(--color-hairline);
+}
+
+.faq__question {
+  padding: 20px 0;
+  cursor: pointer;
+  font-size: clamp(18px, 1.6vw, 20px);
+}
+
+.faq__answer {
+  padding-bottom: 20px;
+  color: var(--color-muted);
+  font-size: 16px;
+  line-height: 1.55;
+}

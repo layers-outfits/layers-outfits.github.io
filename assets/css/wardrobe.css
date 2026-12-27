@@ -1,0 +1,37 @@
+/* MARK: - Wardrobe */
+
+.wardrobe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  padding: var(--space-section) var(--space-page);
+}
+
+.wardrobe__screens {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(24px, 7vw, 96px);
+  width: 100%;
+}
+
+.wardrobe__screen {
+  display: flex;
+  flex: 1 1 280px;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-small);
+  max-width: 400px;
+}
+
+.wardrobe__image {
+  width: 100%;
+  height: auto;
+}
+
+.wardrobe__caption {
+  color: var(--color-muted);
+  font-size: 16px;
+  text-align: center;
+}

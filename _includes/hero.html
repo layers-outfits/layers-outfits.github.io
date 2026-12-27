@@ -1,0 +1,37 @@
+<section class="hero">
+  <p class="eyebrow">{{ text.hero.eyebrow }}</p>
+  <h1 class="hero__title">{{ text.hero.title_start }}<br>{{ text.hero.title_end }}</h1>
+  <p class="lead">{{ text.hero.text }}</p>
+  {% include store-button.html %}
+  <div class="steps">
+    <figure class="steps__step">
+      <div class="steps__picture">
+        <img class="steps__garment" src="/assets/images/before.webp" alt="{{ text.hero.snap.alt }}">
+      </div>
+      <figcaption class="steps__caption">
+        <span class="steps__title">{{ text.hero.snap.title }}</span>
+        <span class="steps__text">{{ text.hero.snap.text }}</span>
+      </figcaption>
+    </figure>
+    {% include arrow.html %}
+    <figure class="steps__step">
+      <div class="steps__picture">
+        <img class="steps__garment" src="/assets/images/after.webp" alt="{{ text.hero.enhance.alt }}">
+      </div>
+      <figcaption class="steps__caption">
+        <span class="steps__title">{{ text.hero.enhance.title }}</span>
+        <span class="steps__text">{{ text.hero.enhance.text }}</span>
+      </figcaption>
+    </figure>
+    {% include arrow.html %}
+    <figure class="steps__step">
+      <div class="steps__picture">
+        {% include outfit.html %}
+      </div>
+      <figcaption class="steps__caption">
+        <span class="steps__title">{{ text.hero.combine.title }}</span>
+        <span class="steps__text">{{ text.hero.combine.text }}</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>

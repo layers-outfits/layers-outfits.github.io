@@ -1,0 +1,39 @@
+/* MARK: - Privacy */
+
+.privacy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+  padding: var(--space-section) var(--space-page);
+  background: var(--color-sand);
+}
+
+.privacy__points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-large);
+  width: 100%;
+  max-width: 1200px;
+}
+
+.privacy__point {
+  display: flex;
+  flex: 1 1 260px;
+  flex-direction: column;
+  gap: var(--space-small);
+  padding-top: 20px;
+  border-top: 1px solid #d8cec3;
+}
+
+.privacy__title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.privacy__text {
+  color: var(--color-muted);
+  font-size: 16px;
+  line-height: 1.55;
+}

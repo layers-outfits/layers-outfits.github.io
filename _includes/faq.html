@@ -1,0 +1,11 @@
+<section class="faq">
+  {% include section-heading.html title=text.faq.title %}
+  <div class="faq__list">
+    {%- for item in text.faq.questions %}
+    <details class="faq__item">
+      <summary class="faq__question">{{ item.question }}</summary>
+      <p class="faq__answer">{{ item.answer }}</p>
+    </details>
+    {%- endfor %}
+  </div>
+</section>
