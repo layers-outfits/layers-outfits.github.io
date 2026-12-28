@@ -27,9 +27,9 @@ hero:
     alt: The same jacket after AI enhancement
   combine:
     title: 3. Build an outfit
-    text: Add jeans, boots and a bag, then save it
+    text: Add jeans, sneakers and a bag, then save it
 outfit:
-  alt: An outfit with a jacket, T-shirt, jeans, bag, sunglasses and boots
+  alt: An outfit with a jacket, T-shirt, jeans, bag, glasses and sneakers
 try_on:
   eyebrow: AI try-on
   title: Try it on without changing
