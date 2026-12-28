@@ -86,14 +86,14 @@ faq:
   questions:
     - question: "Do I need an account to start?"
       answer: "No. Open the app and add your clothes right away."
-    - question: "Is the app useful without AI?"
-      answer: "Yes. The camera, background removal, outfits and search all work without it."
+    - question: "What can I do without AI?"
+      answer: "All the essentials: snap items, remove backgrounds, build outfits and search."
     - question: "How do I turn off the subscription?"
-      answer: "iPhone Settings → your name → Subscriptions. Deleting the app is not enough."
+      answer: "Device Settings → your name → Subscriptions. Deleting the app is not enough."
     - question: "Can I erase everything?"
       answer: "Yes. Layers Settings has Delete All Data and Delete Account."
     - question: "Will my iPhone or iPad work?"
-      answer: "You need iOS 27 or later."
+      answer: "You need iOS 27 or iPadOS 27 or later."
 closing:
   title: Easier mornings
 footer:
