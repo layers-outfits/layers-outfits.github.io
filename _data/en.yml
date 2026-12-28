@@ -19,7 +19,7 @@ hero:
     tablet: iPad
   snap:
     title: 1. Snap an item
-    text: On the floor or on a chair. The background is removed for you
+    text: "Shoot wherever it’s handy, the background disappears"
     alt: A crumpled jacket cut out from a photo
   enhance:
     title: 2. Enhance the photo
@@ -27,7 +27,7 @@ hero:
     alt: The same jacket after AI enhancement
   combine:
     title: 3. Build an outfit
-    text: Add jeans, sneakers and a bag, then save it
+    text: "Put the pieces together and save the look for later"
 outfit:
   alt: An outfit with a jacket, T-shirt, jeans, bag, glasses and sneakers
 try_on:
@@ -40,7 +40,7 @@ try_on:
 layers:
   eyebrow: Layers
   title: What goes over what
-  text: "Spread an outfit into layers and drag an item higher or lower, just like in the&nbsp;app."
+  text: "Decide what goes over and what goes under: drag an item to its&nbsp;layer."
   accessories: Accessories
   bags: Bags
   outerwear: Outerwear
@@ -50,9 +50,9 @@ layers:
 wardrobe:
   eyebrow: Wardrobe and outfits
   title: Find things right away
-  text: "The app sorts your items into categories and keeps outfits under the names you give&nbsp;them."
+  text: "Keep your items in categories and give your outfits your own&nbsp;names."
   items:
-    caption: Search and filters for your items
+    caption: "Your whole wardrobe, neatly arranged"
     alt: The wardrobe screen in Layers
   outfits:
     caption: For work, weekends and walks
@@ -66,7 +66,7 @@ privacy:
     text: Items, outfits and photos are kept on your iPhone or iPad.
   permission:
     title: AI only with permission
-    text: A photo is sent for processing only when you ask to enhance it or try it on. You can turn this off.
+    text: "A photo is sent for processing only when you tap."
   ads:
     title: No ads
     text: No banners and no pop-up videos.
@@ -79,21 +79,21 @@ premium:
   requests: AI requests
   once: in total
   monthly: a month
-  note: An AI request is one photo enhancement or one mannequin try-on.
-  subscription: Monthly or yearly subscription, cancel any time.
+  note: "Every photo enhancement and every try-on uses one AI request."
+  subscription: "Monthly and yearly subscription, cancel any time."
 faq:
   title: Questions
   questions:
-    - question: Do I need to sign up?
-      answer: No. Open the app and start adding your clothes.
-    - question: What works without AI?
-      answer: "Everything except photo enhancement and mannequin try-on: the camera, background removal, outfits and search."
-    - question: How do I cancel my subscription?
-      answer: Open Settings on your iPhone, tap your name, then Subscriptions. Deleting the app does not cancel it.
-    - question: How do I delete my data?
-      answer: Layers Settings has Delete All Data and Delete Account.
-    - question: What does the app run on?
-      answer: iPhone and iPad with iOS 27 or later.
+    - question: "Do I need an account to start?"
+      answer: "No. Open the app and add your clothes right away."
+    - question: "Is the app useful without AI?"
+      answer: "Yes. The camera, background removal, outfits and search all work without it."
+    - question: "How do I turn off the subscription?"
+      answer: "iPhone Settings → your name → Subscriptions. Deleting the app is not enough."
+    - question: "Can I erase everything?"
+      answer: "Yes. Layers Settings has Delete All Data and Delete Account."
+    - question: "Will my iPhone or iPad work?"
+      answer: "You need iOS 27 or later."
 closing:
   title: Easier mornings
 footer:
