@@ -2,6 +2,7 @@ meta:
   title: "Layers: AI Outfit Maker"
   description: "Photograph your clothes and build outfits on your phone."
   path: /en/
+  support_path: /support/en/
 header:
   menu: Menu
   features: Features
