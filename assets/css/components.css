@@ -50,28 +50,18 @@
 .store-badge {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
   min-height: 56px;
-  padding: 0 22px 0 18px;
+  padding: 0 24px;
   border-radius: 12px;
   background: var(--color-ink);
   color: var(--color-surface);
-  text-align: left;
-}
-
-.store-badge__icon {
-  width: 28px;
-  height: 28px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
 }
 
 .store-badge__text {
   display: flex;
   flex-direction: column;
   line-height: 1.1;
+  text-align: center;
 }
 
 .store-badge__caption {
