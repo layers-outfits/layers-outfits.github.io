@@ -45,6 +45,36 @@
   font-weight: 600;
 }
 
+/* MARK: - Store Badge */
+
+.store-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 56px;
+  padding: 0 24px;
+  border-radius: 12px;
+  background: var(--color-ink);
+  color: var(--color-surface);
+}
+
+.store-badge__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.store-badge__caption {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.store-badge__name {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
 /* MARK: - Arrow */
 
 .arrow {

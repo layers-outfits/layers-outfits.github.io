@@ -9,7 +9,8 @@ header:
   premium: Premium
   support: Support
 store:
-  soon: Coming soon to the App Store
+  soon: Coming soon to the
+  name: App Store
   download: Download on the App Store
 hero:
   title_start: Your whole closet
