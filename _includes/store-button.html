@@ -1,5 +1,11 @@
 {%- if site.app_store_url == "" -%}
-<span class="store-button">{{ text.store.soon }}</span>
+<span class="store-badge">
+  <svg class="store-badge__icon" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 5.5h3"/></svg>
+  <span class="store-badge__text">
+    <span class="store-badge__caption">{{ text.store.soon }}</span>
+    <span class="store-badge__name">{{ text.store.name }}</span>
+  </span>
+</span>
 {%- else -%}
 <a class="store-button" href="{{ site.app_store_url }}">{{ text.store.download }}</a>
 {%- endif -%}

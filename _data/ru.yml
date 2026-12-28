@@ -9,7 +9,8 @@ header:
   premium: Premium
   support: Поддержка
 store:
-  soon: Скоро в App Store
+  soon: Скоро в
+  name: App Store
   download: Скачать в App Store
 hero:
   title_start: Весь ваш шкаф
