@@ -112,6 +112,6 @@
   }
 
   .steps__picture {
-    height: 420px;
+    height: auto;
   }
 }

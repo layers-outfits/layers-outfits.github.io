@@ -72,7 +72,7 @@
 
 @media (max-width: 760px) {
   .arrow {
-    margin-top: var(--space-large);
+    margin-block: calc(var(--space-large) * 1.5) var(--space-small);
     transform: rotate(90deg);
   }
 }
