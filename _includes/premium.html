@@ -1,34 +1,27 @@
 <section class="premium" id="premium">
-  <p class="eyebrow premium__eyebrow">Layers</p>
-  <h2 class="premium__title">Premium</h2>
-  <p class="premium__lead">{{ text.premium.text }}</p>
-  <div class="premium__card">
-    <table class="premium__table">
-      <thead>
-        <tr>
-          <td></td>
-          <th class="premium__plan" scope="col">{{ text.premium.free }}</th>
-          <th class="premium__plan premium__plan--paid" scope="col">{{ text.premium.paid }}</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <th class="premium__feature" scope="row">{{ text.premium.items }}</th>
-          <td class="premium__free">12</td>
-          <td class="premium__paid">∞</td>
-        </tr>
-        <tr>
-          <th class="premium__feature" scope="row">{{ text.premium.outfits }}</th>
-          <td class="premium__free">3</td>
-          <td class="premium__paid">∞</td>
-        </tr>
-        <tr>
-          <th class="premium__feature" scope="row">{{ text.premium.requests }}</th>
-          <td class="premium__free">3 <span class="premium__period">{{ text.premium.once }}</span></td>
-          <td class="premium__paid">50–150 <span class="premium__period">{{ text.premium.monthly }}</span></td>
-        </tr>
-      </tbody>
-    </table>
+  <div class="premium__heading">
+    <p class="premium__eyebrow">Layers</p>
+    <h2 class="premium__title">Premium</h2>
+  </div>
+  <p class="lead">{{ text.premium.text }}</p>
+  <div class="premium__cards">
+    <ul class="premium__card premium__benefits">
+      <li class="premium__benefit">
+        <span class="premium__symbol" aria-hidden="true">∞</span>
+        <p class="premium__name">{{ text.premium.items }}<span class="premium__detail">{{ text.premium.items_free }}</span></p>
+      </li>
+      <li class="premium__benefit">
+        <span class="premium__symbol" aria-hidden="true">∞</span>
+        <p class="premium__name">{{ text.premium.outfits }}<span class="premium__detail">{{ text.premium.outfits_free }}</span></p>
+      </li>
+    </ul>
+    <div class="premium__card premium__requests">
+      <div class="premium__benefit">
+        <span class="premium__symbol">100</span>
+        <p class="premium__name">{{ text.premium.requests }}<span class="premium__detail">{{ text.premium.requests_use }}</span></p>
+      </div>
+      <p class="premium__free">{{ text.premium.requests_free }}</p>
+    </div>
   </div>
   <p class="premium__note">{{ text.premium.note }}<br>{{ text.premium.subscription }}</p>
 </section>
