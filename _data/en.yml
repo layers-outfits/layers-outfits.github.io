@@ -74,13 +74,13 @@ privacy:
     text: No banners and no pop-up videos.
 premium:
   text: "Start for free. Premium lifts the limits and adds AI requests every&nbsp;month."
-  free: Free
-  paid: Premium
-  items: Items
-  outfits: Outfits
-  requests: AI requests
-  once: in total
-  monthly: a month
+  items: "Items"
+  items_free: "12 without a plan"
+  outfits: "Outfits"
+  outfits_free: "3 without a plan"
+  requests: "AI requests a month"
+  requests_use: "photo enhancement and try-on"
+  requests_free: "3 requests in total without a plan"
   note: "Every photo enhancement and every try-on uses one AI request."
   subscription: "Monthly and yearly plans. Cancel any time."
 faq:

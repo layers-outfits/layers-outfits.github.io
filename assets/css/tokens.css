@@ -42,14 +42,10 @@
   --color-muted: #5f5a54;
   --color-accent: #7a6652;
   --color-hairline: #e4ddd5;
-  --color-night: #12100e;
-  --color-night-text: #f7f2ec;
-  --color-night-muted: #a79f96;
-  --color-night-hairline: rgba(217, 195, 165, 0.22);
   --color-champagne: #d9c3a5;
-  --gradient-enhance: linear-gradient(100deg, #ffd3ae, #ffb3cd 40%, #d9c4ff 70%, #b6d4ff);
 
   --font-display: "Playfair Display", Georgia, serif;
+  --font-serif: ui-serif, "New York", Georgia, serif;
   --font-body: -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif;
 
   --size-title: clamp(36px, 4.4vw, 56px);
